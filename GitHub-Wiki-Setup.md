@@ -1,3 +1,4 @@
+# GitHub Wiki Setup <1/14/2026>
 ## Summery
 For week 1 we were told to set up this tech journal on GitHub wiki by creating an account with our Champlain College emails and creating a new public repository.
 

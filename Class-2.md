@@ -1,1 +1,3 @@
 # Notes
+
+In this class we talked about what cybersecurity is and connected it to physical examples like how we protect our homes. We also went over that in order to stop an attacker we have to think like an attacker. We looked back in time at a few of the first examples of hacking, which went back to 1834 when two criminals gained unauthorized access to the French telegraph for financial market information, and other notable attacks like Kevin Mitnick who hacked into the Ark in 1979, and the Morris Worm accident in 1988.

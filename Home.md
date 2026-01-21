@@ -3,6 +3,7 @@ This is where you'll find my notes for the classes, labs, activities, and other 
 
 ## Classes
 * Class 1 <1/14/26> Syllabus read through and basic introductions to each other and the class.
+* [[Class 2]] <1/21/26> Intro to cybersecurity
 
 ## Labs
 * 

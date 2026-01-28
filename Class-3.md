@@ -1,2 +1,2 @@
 # What we did in class
-We started with a basic introduction to what a virtual machine (VM) is and a quick review as to what an OS is, which lead us into a more in depth explanation of Linux OS, more specifically Kali Linux OS.
+We started with a basic introduction to what a virtual machine (VM) is and a quick review as to what an OS is, which lead us into a more in depth explanation of Linux OS, more specifically Kali Linux OS. With this we learned a few useful commands we'll use in Linux, plus what a sudo user is, and what scripting is.

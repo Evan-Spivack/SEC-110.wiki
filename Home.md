@@ -8,6 +8,7 @@ This is where you'll find my notes for the classes, labs, activities, and other 
 
 ## Class Activities
 * [[CIA Triad Activity]]
+* [[Kali VM]]
 
 ## Labs
 * 

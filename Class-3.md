@@ -1,1 +1,1 @@
-# What WE Did in Class
+# What we did in class

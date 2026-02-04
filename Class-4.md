@@ -1,2 +1,2 @@
 # Summery
-In this class we started by talking about the difference between vulnerability, threats, and attacks, before moving on to the adversary spectrum, which models who would be more or less harmful when it comes to types of hackers.
+In this class we started by talking about the difference between vulnerability, threats, and attacks, before moving on to the adversary spectrum, which models who would be more or less harmful when it comes to types of hackers. This spectrum also includes different teams who take on different roles of cybersecurity and different types of.

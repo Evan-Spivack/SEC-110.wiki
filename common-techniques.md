@@ -6,3 +6,4 @@
 * > Vishing (voice phishing)
 * Pretexting
 * Baiting
+* Deep Fakes

@@ -3,5 +3,6 @@
 * Phishing
 * > Spear Phishing
 * >  Whaling
-
-* Vishing (voice phishing)
+* > Vishing (voice phishing)
+* Pretexting
+* Baiting

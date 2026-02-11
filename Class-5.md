@@ -1,1 +1,2 @@
 # Summery
+We started off by talking about what bias is overall, where we see it, and how it connects to cybersecurity. One of the impacts bias has on the world of cybersecurity is decision quality, basically meaning thinking of meeting the goals, logical thinking, and other things to make sure, for example, when looking for a type of tool to use, finding which company makes the best tool or software that meets the needs of the company. We then talked about different types of bias.

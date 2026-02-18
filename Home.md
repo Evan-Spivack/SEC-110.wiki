@@ -2,12 +2,12 @@
 This is where you'll find my notes for the classes, labs, activities, and other assignments. You'll also find the resources I used to complete the assignments.
 
 ## Classes
-* Class 1 <1/14/26> Syllabus read through and basic introductions to each other and the class
-* [[Class 2]] <1/21/26> Intro to cybersecurity and the CIA Triad
-* [[Class 3]] <1/28/26> Intro to Kali Linux OS and virtual machines (VMs)
-* [[Class 4]] <2/4/26> Risks, adversaries, and threats
-* [[Class 5]] <2/11/26> How bias and human factors impact cybersecurity
-* [[Class 6]] <2/18/26> Data security
+* Intro <1/14/26> Syllabus read through and basic introductions to each other and the class
+* [[Class 1]] <1/21/26> Intro to cybersecurity and the CIA Triad
+* [[Class 2]] <1/28/26> Intro to Kali Linux OS and virtual machines (VMs)
+* [[Class 3]] <2/4/26> Risks, adversaries, and threats
+* [[Class 4]] <2/11/26> How bias and human factors impact cybersecurity
+* [[Class 5]] <2/18/26> Data security
 
 ## Class Activities
 * [[CIA Triad Activity]]

@@ -9,6 +9,7 @@ This is where you'll find my notes for the classes, labs, activities, and other 
 * [[Class 4]] <2/11/26> How bias and human factors impact cybersecurity
 * [[Class 5]] <2/18/26> Data security
 * [[Class 6]] <2/25/26> System Security
+* [[Class 7]] <3/4/26> Cryptography Basics
 
 ## Class Activities
 * [[CIA Triad Activity]]

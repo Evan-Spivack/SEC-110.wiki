@@ -11,6 +11,7 @@ This is where you'll find my notes for the classes, labs, activities, and other 
 * [[Class 6]] <2/25/26> System Security
 * [[Class 7]] <3/4/26> Cryptography Basics
 * [[Class 8]] <3/18/26> Hashing and Modern Ciphers
+* [[Class 9]] <3/25/26> Networking Basics
 
 ## Class Activities
 * [[CIA Triad Activity]]

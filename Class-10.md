@@ -16,6 +16,7 @@ We focused on the web, including the difference between it and the internet.
 > *
 > *
 * HTTP Sat Codes
-> * Basic status codes
+> Basic status codes
 * PHP
 * GET vs POST
+* HTML and PHP working together

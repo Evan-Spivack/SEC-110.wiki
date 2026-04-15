@@ -13,6 +13,7 @@ This is where you'll find my notes for the classes, labs, activities, and other 
 * [[Class 8]] <3/18/26> Hashing and Modern Ciphers
 * [[Class 9]] <3/25/26> Networking Basics
 * [[Class 10]] <4/8/26> Web fundamentals
+* [[Class 11]] <4/15/26> Web security
 
 ## Class Activities
 * [[CIA Triad Activity]]

@@ -31,3 +31,6 @@ CSRF is where the attacker basically traps an input field on a trusted site to g
 * Allow/Deny lists
 * CSRF Token Implementation
 * Input Validation and Sanitation
+
+# Certificate Authorities (CA)
+Third party companies that test and certify websites to make sure the site is in fact secure. These certificates have to be renewed after a specified amount of time by the same company, and information about them can be seen by client side users of websites.
